@@ -5,7 +5,7 @@ public class Post {
     String surname; // поле фамилии
     String passport; // поле номера паспорта
     String phone; // поле номера телефона
-    String subscription; // поле согласия пользователя на новости о скидках в виде смс
+    Boolean subscription; // поле согласия пользователя на новости о скидках в виде смс
     FormDate birthday;
 
 
