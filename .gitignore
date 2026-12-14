@@ -12,9 +12,10 @@ target/
 *.iws
 *.iml
 *.ipr
-.idea
+.idea/
 target/
 .iml
+gigaide/
 
 
 ### Eclipse ###
